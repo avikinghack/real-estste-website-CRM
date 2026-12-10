@@ -1,0 +1,6 @@
+{
+  "name": "PropVault",
+  "description": "Multi-tenant Real Estate Portal, Agency CRM, Super Admin Console, and Offline-Ready Field Agent PWA backed by PostgreSQL.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
